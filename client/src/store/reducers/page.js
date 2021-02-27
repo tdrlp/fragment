@@ -8,6 +8,7 @@ const reducer = (state = initState, action) => {
     switch (action.type) {
         case SET_IS_PAGE_LOADING:
             return {
+                ...state,
                 isPageLoading: action.isPageLoading,
             };
         default:
