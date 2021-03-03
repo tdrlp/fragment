@@ -1,7 +1,3 @@
 .posts {
-	height: 100%;
-
-	&.not-loaded {
-		text-align: center;
-	}
+	height: inherit;
 }
